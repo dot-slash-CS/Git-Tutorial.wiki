@@ -137,5 +137,5 @@ be added later. For now, happy hacking and go be creative!
 ## By the Way...
 One important thing to note is that *your work on GitHub is public*. Your code is available to anyone who's interested, unless you'd
 prefer to pay for an account upgrade to use private repositories. But this doesn't mean that other people can freely steal your code.
-Remember when you made your GitHub repository and we told you to not add a license? Well, you can add add
+Remember when you made your GitHub repository and we told you to not add a license? Well, you can add
 [an open-source license](http://choosealicense.com/) to protect your work. And even if you don't add a license, your work is still protected by standard copyright laws. Your GitHub repository and your commit history is proof that you own your code.
