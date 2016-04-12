@@ -129,12 +129,11 @@ The excitement just keeps building!
 ## The Conclusion
 Now you can start using GitHub to publish your projects and provide updates on your progress!  
 Just remember that making changes to your GitHub repository has three steps: `add`, `commit`, and `push`.  
-There's still more to learn, specifically cloning, pulling, forking, and merging, but those are slightly more advanced topic that will
+There's still more to learn, specifically cloning, pulling, forking, and merging, but those are slightly more advanced topics that will
 be added later. For now, happy hacking and go be creative!
 
 ## By the Way...
 One important thing to note is that *your work on GitHub is public*. Your code is available to anyone who's interested, unless you'd
 prefer to pay for an account upgrade to use private repositories. But this doesn't mean that other people can freely steal your code.
 Remember when you made your GitHub repository and we told you to not add a license? Well, you can add add
-[an open-source license](http://choosealicense.com/) to protect your work. And even if you don't add a license, your work is still
-protected by standard copyright laws. Your GitHub repository and your commit history is proof that you own your code.
+[an open-source license](http://choosealicense.com/) to protect your work. And even if you don't add a license, your work is still protected by standard copyright laws. Your GitHub repository and your commit history is proof that you own your code.
