@@ -74,7 +74,7 @@ The excitement just keeps building!
   - This helps Git identify you.
 9. Use the command `git config --global useremail "[youremail@whatever.yes]"`.
   - Replace `[youremail@whatever.yes]` with your email address.
-  - This command connects this Git repository with your GitHub account.
+  - This command connects Git on your computer with your GitHub account.
 10. Use the command `git status`.
   - Nothing too exciting at the moment. Notice it says "nothing to commit". That's because our directory is empty!
 11. Use the command `echo "# Hello, World" >> README.md`
@@ -113,6 +113,7 @@ The excitement just keeps building!
   - Replace `[repository_url.git]` with the url of the GitHub repository we made earlier.
   - You can find it on your repository's webpage, or you can use the url of that webpage and add .git to the end.
   - It should look something like this: `https://github.com/username/Hello-World.git`.
+  - This command connects this Git repository to the GitHub repository
 18. Use the command `git push -u origin master`.
   - Now we're *pushing* our changes from our local Git repository to our online GitHub repository.
   - The `-u` option is short for "upstream", which refers to the repository you're linking to; in the future, when you work in this
