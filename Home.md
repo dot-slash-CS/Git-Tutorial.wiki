@@ -85,7 +85,7 @@ The excitement just keeps building!
   - Oh my God, there's red text!
   - It's alright; Git is saying that there's a new file in the directory, and we haven't told Git what to do with it yet.
 13. Use the command `git add README.md`.
-  - We're now adding README.md to the repository.
+  - We're now *adding* README.md to the repository.
   - If you're on Windows and you get a warning about replacing LF with CRLF, don't worry. The reason behind it is
   [complicated](http://stackoverflow.com/questions/1967370/git-replacing-lf-with-crlf/20653073), but it won't cause any real
   problems for us.
