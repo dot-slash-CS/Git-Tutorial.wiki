@@ -124,6 +124,7 @@ The excitement just keeps building!
   - This displays a history of your commits in your local Git repository.
 20. Go to your GitHub repository in your internet browser.
   - You'll be able to see your latest commit, as well as "Hello, World" in large lettering in the bottom half of the page.
+  - What you're seeing is the contents of the README.md file that we made, added, committed, and pushed.
 21. Feel a sense of accomplishment.
   - You're amazing. You really are!
   
