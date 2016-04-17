@@ -72,7 +72,7 @@ The excitement just keeps building!
 8. Use the command `git config --global user.name "[Firstname] [Lastname]"`.
   - Replace `[Firstname]` with your first name, and `[Lastname]` with your last name
   - This helps Git identify you.
-9. Use the command `git config --global useremail "[youremail@whatever.yes]"`.
+9. Use the command `git config --global user.email "[youremail@whatever.yes]"`.
   - Replace `[youremail@whatever.yes]` with your email address.
   - This command connects Git on your computer with your GitHub account.
 10. Use the command `git status`.
